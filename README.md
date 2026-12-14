@@ -39,3 +39,48 @@ tasks more effectively.
 - Displays the teacher–student interaction.
 - Presents the teacher's dialogue analysis.
 - Shows proposed prompt improvements and the current prompt memory.
+
+  ## Installation and Usage
+
+### 1. Open the notebook in Google Colab
+
+Open `teacher_student_agent.ipynb` from this repository in Google Colab.
+
+### 2. Configure API keys and credentials
+
+The project requires a Gemini API key and Supabase credentials.
+
+In Google Colab add the following secrets:
+
+| Secret name | Description |
+|---|---|
+| `Gemini_api_key` | Gemini API key |
+| `SUPABASE_URL` | Supabase project URL |
+| `SUPABASE_KEY` | Supabase publishable key |
+| `SUPABASE_SECRET_KEY` | Supabase secret key for administrative operations |
+| `ADMIN_PASSWORD` | Password for the admin panel |
+
+### 3. Run the notebook
+
+Execute the notebook cells in order, ensuring that the required packages are installed before their imports.
+
+The notebook will:
+
+1. Load Qwen2.5-VL-3B-Instruct.
+2. Initialize the Gemini API connection.
+3. Connect to the Supabase database.
+4. Load the shared prompt memory.
+5. Initialize the Gradio application.
+
+### 4. Launch the application
+
+Run the final cell to launch the Gradio interface.
+
+The application provides an interface for:
+- Uploading images and asking visual reasoning questions.
+- Observing the Qwen–Gemini dialogue.
+- Reviewing Gemini's analysis and proposed prompt improvements.
+- Managing prompt suggestions through the admin panel.
+
+**Note:** The Supabase project must already contain the required tables, database function, and access policies for shared prompt memory and administrative 
+operations.
