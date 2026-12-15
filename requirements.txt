@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+accelerate
+qwen-vl-utils
+google-genai
+gradio
+supabase
+Pillow
+numpy
